@@ -1,7 +1,7 @@
 (() => {
   "use strict";
 
-  const API_BASE = window.API_BASE || "http://127.0.0.1:2200";
+  const API_BASE = window.API_BASE || "https://mental-health-tracker-yn6i.onrender.com";
 
   const form = document.getElementById("predict-form");
   const submitBtn = document.getElementById("submit-btn");
